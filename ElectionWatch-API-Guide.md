@@ -1,8 +1,6 @@
-# ElectionWatch API Guide
-
 ## Overview
 
-ElectionWatch is a comprehensive platform designed to monitor, analyze, and combat misinformation during elections. The system uses advanced AI to detect, classify, and track disinformation narratives in African electoral contexts.
+ElectionWatch is a multi-agent system designed for the ElectionWatch platform. It uses the Google Agent Development Kit (ADK) to orchestrate various specialized agents for tasks related to misinformation tracking, actor identification, trend analysis, and lexicon management.
 
 **Base URL**: `http://localhost:8080` (local development)  
 **Production URL**: `https://electionwatch-agents-api-97682702333.europe-west1.run.app`
