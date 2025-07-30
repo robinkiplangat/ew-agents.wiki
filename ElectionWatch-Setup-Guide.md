@@ -1,5 +1,3 @@
-# ElectionWatch Setup Guide
-
 ## 🚀 Quick Start
 
 ### Prerequisites
